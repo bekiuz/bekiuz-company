@@ -379,12 +379,15 @@ document.getElementById("contactForm").addEventListener("submit",async function(
     return;
   }
   if(telegram){
-    window.open("https://t.me/"+encodeURIComponent(telegram)+"?text="+encodeURIComponent(message),"_blank","noopener,noreferrer");
-    feedback.textContent="Telegram ochildi. Xabarni tekshirib, o‘zingiz yuboring.";
-    return;
+    var telegramWindow=window.open("https://t.me/"+encodeURIComponent(telegram)+"?text="+encodeURIComponent(message),"_blank","noopener,noreferrer");
+    if(telegramWindow){
+      feedback.textContent="Telegram oynasi ochildi. Xabarni tekshirib, o‘zingiz yuboring.";
+      return;
+    }
+    feedback.textContent="Brauzer yangi oynani blokladi. Xabar matnini nusxalashga urinilmoqda.";
   }
   var copied=await copyMessage(message);
-  feedback.textContent=copied?"Xabar matni nusxalandi.":"Xabarni tayyorlashda xatolik yuz berdi.";
+  feedback.textContent=copied?"Xabar matni nusxalandi. Telegram yoki email orqali o‘zingiz yuboring.":"Xabarni nusxalab bo‘lmadi. Iltimos, aloqa havolasi orqali yozing.";
 });
 var revealItems=document.querySelectorAll(".reveal");
 if("IntersectionObserver" in window){
