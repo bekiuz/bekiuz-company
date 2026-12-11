@@ -189,7 +189,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
       <span class="brand-mark">B.</span>
       <span class="brand-text"><strong>BEKIUZ</strong><small>COMPANY / STUDIO</small></span>
     </a>
-    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menyuni ochish" aria-expanded="false">☰</button>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="mainNav">☰</button>
     <nav class="nav" id="mainNav" aria-label="Asosiy navigatsiya">
       <a href="#services">Xizmatlar</a>
       <a href="#work">Konseptlar</a>
@@ -379,8 +379,15 @@ document.getElementById("contactForm").addEventListener("submit",async function(
     return;
   }
   if(telegram){
-    window.open("https://t.me/"+encodeURIComponent(telegram)+"?text="+encodeURIComponent(message),"_blank","noopener,noreferrer");
-    feedback.textContent="Telegram ochildi. Xabarni tekshirib, o‘zingiz yuboring.";
+    var telegramWindow=window.open("https://t.me/"+encodeURIComponent(telegram)+"?text="+encodeURIComponent(message),"_blank","noopener,noreferrer");
+    if(telegramWindow){
+      feedback.textContent="Telegram oynasi ochildi. Xabarni tekshirib, o‘zingiz yuboring.";
+      return;
+    }
+    var telegramCopied=await copyMessage(message);
+    feedback.textContent=telegramCopied
+      ?"Brauzer Telegram oynasini blokladi. Xabar nusxalandi — Telegram orqali o‘zingiz yuboring."
+      :"Brauzer Telegram oynasini blokladi va xabarni nusxalab bo‘lmadi. Telegram havolasini alohida ochib, matnni qayta kiriting.";
     return;
   }
   var copied=await copyMessage(message);
