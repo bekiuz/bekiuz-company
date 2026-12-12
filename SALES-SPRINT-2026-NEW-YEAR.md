@@ -1,70 +1,77 @@
-# BEKIUZ — 2026-yil yakunigacha 1 000 000 so‘m sof foyda sprinti
+# BEKIUZ — 1 000 000 so‘m sof foyda sprinti
 
-**Davr:** 11–31-dekabr 2026  
-**Maqsad:** 1 000 000 so‘m sof foyda. Bu kafolat emas, savdo maqsadi.
+**Davr:** 12–31-dekabr 2026  
+**Maqsad:** 31-dekabrgacha kamida 1 000 000 so‘m sof foyda. Bu kafolat emas, savdo maqsadi.
 
 ## Fokus
 
-Hozircha ko‘p startapni bir vaqtda sotishga urinmaymiz. Birinchi pul oqimi uchun BEKIUZ Company xizmatlarini sotamiz; tayyor mahsulotlardan BEKIUZ Usta demo sifatida ko‘rsatiladi.
+Birinchi pul oqimi uchun asosiy taklif — BEKIUZ Company xizmatlari. BEKIUZ Usta esa tayyor mahsulot demo-si sifatida ko‘rsatiladi. Hozircha yangi mahsulotlar ko‘paytirilmaydi; sotilishi mumkin bo‘lgan xizmatlar aniq va sifatli bajariladi.
 
-## Taklif qilinadigan sinov paketlari
+## Sinov paketlari
 
-Narxlar bozor tasdig‘idan o‘tmagan boshlang‘ich takliflar. Har bir buyurtma hajmi, muddat va mijoz talabi bo‘yicha alohida kelishiladi.
+Narxlar boshlang‘ich sinov takliflari, bozor tasdig‘idan o‘tmagan. Yakuniy narx ish hajmi, muddat va mijoz talabi bilan yozma kelishiladi.
 
 | Paket | Sinov narxi | Tarkibi |
 |---|---:|---|
-| Start sayt | 350 000 so‘m | 1 sahifali mobilga mos sayt, aloqa tugmasi |
-| Telegram bot | 400 000 so‘m | Oddiy menyu, savol-javob oqimi, buyurtma so‘rovi |
+| Start sayt | 350 000 so‘m | 1 sahifali mobilga mos sayt, aloqa CTA |
+| Telegram bot | 400 000 so‘m | Oddiy menyu, savol-javob va buyurtma so‘rovi |
 | Biznes combo | 600 000 so‘m | Landing page + oddiy Telegram bot |
 
 ## Maqsad matematikasi
 
-- Sotuv maqsadi: 1 500 000 so‘m.
-- Xarajatlar limiti: 500 000 so‘mdan oshirmaslik.
-- Sof foyda maqsadi: kamida 1 000 000 so‘m.
-- Masalan: 2 ta combo + 1 ta Start sayt = 1 550 000 so‘m tushum. Xarajatlar 550 000 so‘mdan past bo‘lsa, sof foyda 1 mln so‘mdan oshadi.
+- Rejalashtirilgan tushum: **1 550 000 so‘m**.
+- Xarajatlar uchun yuqori chegara: **500 000 so‘m**.
+- Kutiladigan sof foyda: **1 050 000 so‘m**.
+- Misol: 2 ta combo (1 200 000) + 1 ta Start sayt (350 000) = 1 550 000 so‘m tushum.
+- Agar xarajatlar 500 000 so‘mdan oshsa, 1 mln sof foyda maqsadi bajarilmaydi; qo‘shimcha buyurtma yoki xarajatni kamaytirish kerak.
 
-To‘lov tushmaguncha buyurtma daromad hisoblanmaydi. Hosting, domen, reklama va to‘lov komissiyalarini xarajatga yozish kerak.
+Faqat amalda kelib tushgan to‘lov daromad hisoblanadi. Hosting, domen, reklama, servis va komissiyalar xarajatga yoziladi.
 
-## 20 kunlik ijro rejasi
+## 12–31 dekabr ijro rejasi
 
-### 11–13 dekabr: sotuvga tayyorlash
-- BEKIUZ Company sahifasida aniq xizmatlar va buyurtma chaqirig‘ini ko‘rsatish.
-- BEKIUZ Usta hisoblagichini demo sifatida tekshirish.
-- 3 ta qisqa demo/video va paket tavsifini tayyorlash.
-- Buyurtma qabul qilish jarayonini Telegram orqali qo‘lda sinash.
+### 12–13 dekabr — sotuvga tayyorlash
+- BEKIUZ Company sahifasidagi xizmatlar, narxdan boshlanuvchi taklif va aloqa yo‘lini tekshirish.
+- BEKIUZ Usta demo-sini telefon va kompyuterda sinash.
+- Canva orqali tayyorlangan reklama postini ko‘rib chiqish, matn va aloqa ma’lumotini tekshirish.
+- Har bir paket uchun topshirish mezoni va taxminiy muddatni yozib qo‘yish.
 
-### 14–20 dekabr: mijoz topish
-- Har kuni 10 ta mos kichik biznesga shaxsiy, spam bo‘lmagan taklif yuborish.
-- Avval sayt/botga ehtiyoji ko‘rinib turgan bizneslarni tanlash.
-- Har bir murojaatni: sana, biznes, ehtiyoj, javob, keyingi qadam, kelishilgan summa bo‘yicha qayd etish.
-- Bepul to‘liq ish emas — qisqa demo yoki audit ko‘rsatish.
+### 14–20 dekabr — mijoz topish
+- Kuniga 10 ta mos kichik biznesni o‘rganish.
+- Faqat mos bizneslarga shaxsiy, spam bo‘lmagan taklif yuborish.
+- Bepul to‘liq ish emas — qisqa audit yoki kichik demo ko‘rsatish.
+- Javob, suhbat, taklif va kelishuvlarni jadvalga qayd etish.
 
-### 21–27 dekabr: yetkazish va tavsiya
-- Kelishilgan kichik loyihalarni navbat bilan topshirish.
-- Mijoz roziligi bilan natijani portfolio uchun olish.
-- Har bir topshirilgan ish ortidan bitta tavsiya so‘rash.
+### 21–27 dekabr — buyurtmani bajarish
+- Avval to‘lov va ish hajmi kelishilgan loyihalarni bajarish.
+- Oraliq ko‘rsatishni kelishilgan muddatda yuborish.
+- Mijoz roziligi bilan yakuniy ishni portfolioga qo‘shish.
+- Har bir topshirilgan ish uchun fikr va bitta tavsiya so‘rash.
 
-### 28–31 dekabr: yakun
-- Tushgan pul, qaytarilgan pul va xarajatlarni ajratib hisoblash.
-- Sof foydani tekshirish; hali tushmagan to‘lovlarni daromadga qo‘shmaslik.
-- Qaysi taklifga talab bo‘lganini aniqlab, yanvar strategiyasini tuzish.
+### 28–31 dekabr — hisob-kitob
+- Tushgan pul va barcha xarajatlarni tekshirish.
+- To‘lanmagan hisoblarni daromadga qo‘shmaslik.
+- Sof foydani: tushum − xarajatlar − qaytarilgan to‘lovlar formulasi bilan hisoblash.
+- Natijaga qarab yanvar uchun eng talabgir xizmatni tanlash.
 
-## Kundalik kuzatuv
+## Kundalik savdo ko‘rsatkichlari
 
-| Ko‘rsatkich | Maqsad |
+| Ko‘rsatkich | Kunlik mo‘ljal |
 |---|---:|
-| Yangi mos biznes bilan aloqa | 10/kun |
-| Javoblar | qayd etiladi |
-| Suhbat / uchrashuv | qayd etiladi |
-| Taklif yuborildi | qayd etiladi |
-| To‘langan buyurtma | faqat real tushum |
-| Sof foyda | tushum − barcha xarajatlar |
+| Mos bizneslarni o‘rganish | 10 |
+| Shaxsiy taklif yuborish | 5–10 |
+| Javoblar | haqiqiy son |
+| Suhbatlar | haqiqiy son |
+| Narx takliflari | haqiqiy son |
+| To‘langan buyurtmalar | faqat real tushum |
+
+## Mijozlar ro‘yxati uchun maydonlar
+
+Sana · biznes nomi · aloqa kanali · ehtiyoj · yuborilgan taklif · javob · keyingi qadam · kelishilgan narx · to‘lov holati.
 
 ## Qoidalar
 
-- Natija va muddatni oshirib va’da qilmaslik.
-- Mijoz roziligisiz uning logotipi, rasmi yoki ma’lumotini ishlatmaslik.
-- Domen, pullik servis yoki reklama xarajatini oldindan kelishish.
-- Ishni hajm, narx, muddat va topshirish mezoni yozma kelishilgandan keyin boshlash.
-- Hech qanday deploy, production sozlamasi yoki maxfiy kalit o‘zgarishi bu rejaning bir qismi emas.
+- Natija, muddat yoki daromadni kafolatlab va’da qilmaslik.
+- Mijoz roziligisiz logotip, rasm yoki ma’lumotdan foydalanmaslik.
+- Pullik domen, hosting yoki reklama xarajatini oldindan kelishish.
+- Ishni boshlashdan oldin hajm, narx, muddat va topshirish mezonini yozma tasdiqlash.
+- Production deploy, merge, database migration va maxfiy kalit o‘zgarishlari alohida aniq ruxsatsiz bajarilmaydi.
