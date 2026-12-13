@@ -17,7 +17,7 @@ Do not treat planned prices, proposals, unpaid invoices, or expected revenue as 
 - Confirmed that BEKIUZ Company already has a service-led landing page, service cards, product portfolio, and contact section.
 - Confirmed that BEKIUZ AI Manager is explicitly labelled as a design prototype; keep it that way until integrations and live data are implemented.
 - Confirmed that HEIYIN TV contains sample catalogue cards and clearly labels them as design samples; do not imply licensed streaming or real catalogue availability.
-- Confirmed that Rare Success is an empty Framer starter page. No business purpose or audience is documented, so do not invent a product identity or publish placeholder claims.
+- Rare Success had no documented product direction, so built a restrained editable coming-soon teaser instead of inventing features: charcoal/ivory/amber palette, clear preparation status, and neutral copy. Screenshot checked for visual hierarchy; no publish performed.
 - Started an editable Canva Instagram sales creative for BEKIUZ Company. It uses the existing navy/cyan brand direction and advertises websites, Telegram bots, and AI solutions. The Canva generation job is pending; no finished asset is recorded yet.
 
 ## Sales offer tests (not validated market prices)
