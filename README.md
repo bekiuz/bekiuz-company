@@ -39,6 +39,6 @@ var CONFIG = {
 
 `telegramUsername` — mijozlar yozadigan shaxsiy akkaunt (`bekiuz_009`), `telegramChannelUsername` — portfolio va yangiliklar kanali (`bekiuz_dev`). `contactEmail` maydoniga murojaatlar uchun haqiqiy email kiriting. Keyin o‘zgarishlarni GitHub’ga commit qiling. Saytda kanal havolasi alohida, shaxsiy Telegram esa bevosita aloqa uchun ko‘rsatiladi.
 
-**Muhim:** GitHub Pages statik hosting. Kontakt formasi backend yoki CRM’ga o‘zi ma’lumot saqlamaydi. Telegram/email sozlanmagan bo‘lsa, forma xabarni foydalanuvchi qurilmasida nusxalashga harakat qiladi; bu holatda xabarni foydalanuvchi o‘zi yuboradi. Maxfiy API kalitlarini `index.html` ichiga joylamang.
+**Muhim:** GitHub Pages statik hosting. Kontakt formasi backend yoki CRM’ga o‘zi ma’lumot saqlamaydi. Telegram/email sozlanmagan bo‘lsa, forma xabarni foydalanuvchi qurilmasida nusxalashga harakat qiladi; Telegram oynasi brauzer tomonidan bloklansa ham nusxalash fallback ishlaydi. Har qanday holatda xabarni foydalanuvchi o‘zi yuboradi. Maxfiy API kalitlarini `index.html` ichiga joylamang.
 
 Portfolio kartalari demo-konsepsiyalar deb belgilangan va haqiqiy mijoz ishlari sifatida ko‘rsatilmaydi.
