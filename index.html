@@ -379,8 +379,14 @@ document.getElementById("contactForm").addEventListener("submit",async function(
     return;
   }
   if(telegram){
-    window.open("https://t.me/"+encodeURIComponent(telegram)+"?text="+encodeURIComponent(message),"_blank","noopener,noreferrer");
-    feedback.textContent="Telegram ochildi. Xabarni tekshirib, o‘zingiz yuboring.";
+    var copied=await copyMessage(message);
+    var telegramUrl="https://t.me/"+encodeURIComponent(telegram)+"?text="+encodeURIComponent(message);
+    var opened=window.open(telegramUrl,"_blank");
+    if(opened){
+      feedback.textContent=copied?"Telegram sahifasi ochildi. Xabar ham nusxalandi — Telegramda tekshirib yuboring.":"Telegram sahifasi ochildi. Xabarni tekshirib, o‘zingiz yuboring.";
+    }else{
+      feedback.textContent=copied?"Brauzer Telegram oynasini blokladi. Xabar nusxalandi; Telegramni ochib joylashtiring.":"Brauzer Telegram oynasini blokladi va xabar nusxalanmadi. Telegram manzilini ochib, xabarni qayta kiriting.";
+    }
     return;
   }
   var copied=await copyMessage(message);
