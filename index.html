@@ -189,7 +189,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
       <span class="brand-mark">B.</span>
       <span class="brand-text"><strong>BEKIUZ</strong><small>COMPANY / STUDIO</small></span>
     </a>
-    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menyuni ochish" aria-expanded="false">☰</button>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menyuni ochish" aria-controls="mainNav" aria-expanded="false">☰</button>
     <nav class="nav" id="mainNav" aria-label="Asosiy navigatsiya">
       <a href="#services">Xizmatlar</a>
       <a href="#work">Konseptlar</a>
@@ -300,11 +300,11 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
     <div class="contact-panel reveal">
       <div class="contact-copy"><div class="section-kicker">06 / Aloqa</div><h2>Keyingi g‘oya<br>sizniki.</h2><p>Loyihangiz haqida qisqacha yozing. Biz vazifani ko‘rib chiqib, keyingi qadamni muhokama qilamiz.</p><div class="contact-links"><a class="contact-link" href="https://github.com/bekiuz" target="_blank" rel="noreferrer">GITHUB ↗</a><a class="contact-link" id="channelLink" href="#contact" hidden>TELEGRAM CHANNEL ↗</a><a class="contact-link" id="telegramLink" href="#contact" hidden>TELEGRAM ↗</a><a class="contact-link" id="emailLink" href="#contact" hidden>EMAIL ↗</a></div></div>
       <form class="contact-form" id="contactForm">
-        <div class="field-row"><div class="field"><label for="name">ISMINGIZ</label><input id="name" name="name" required maxlength="80" placeholder="Ismingiz"></div><div class="field"><label for="method">ALOQA</label><input id="method" name="method" required maxlength="120" placeholder="@username yoki email"></div></div>
+        <div class="field-row"><div class="field"><label for="name">ISMINGIZ</label><input id="name" name="name" autocomplete="name" required maxlength="80" placeholder="Ismingiz"></div><div class="field"><label for="method">ALOQA</label><input id="method" name="method" autocomplete="off" inputmode="email" required maxlength="120" placeholder="@username yoki email"></div></div>
         <div class="field"><label for="service">QAYSI XIZMAT?</label><select id="service" name="service"><option>Web-sayt</option><option>Telegram bot</option><option>AI yechim</option><option>Grafik dizayn</option><option>Brending</option><option>UI/UX dizayn</option><option>Boshqa loyiha</option></select></div>
         <div class="field"><label for="details">LOYIHA HAQIDA</label><textarea id="details" name="details" required maxlength="1500" placeholder="G‘oyangiz yoki hal qilmoqchi bo‘lgan vazifangiz..."></textarea></div>
         <button class="contact-submit" type="submit">SO‘ROVNI YUBORISH ↗</button>
-        <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+        <p class="form-feedback" id="formFeedback" role="status" aria-live="polite" aria-atomic="true"></p>
       </form>
     </div>
   </div>
