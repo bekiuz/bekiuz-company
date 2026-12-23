@@ -13,9 +13,10 @@ Sell only clearly scoped starter work that can be delivered and tested in the re
 |---|---:|---|---|
 | One-page business landing | 500,000 UZS | One responsive page, service summary, contact links, basic metadata | Domain/hosting fees, online payments, CMS |
 | Simple Telegram enquiry bot | 500,000 UZS | Start/help flow, basic menu, collect enquiry details, send enquiry to owner | Payments, CRM, bulk messaging, complex admin |
-| Landing + enquiry bot bundle | 900,000 UZS | Both starter scopes above, one consistent brand style | Paid third-party services, domain, hosting, payment gateway |
+| Mini landing + enquiry bot bundle | 600,000 UZS | Very small one-page landing (up to 3 sections) + one basic enquiry flow; client supplies all copy and images | Admin panel, payments, CRM, CMS, custom AI, domain/hosting fees |
+| Standard landing + enquiry bot bundle | 900,000 UZS | One-page landing (up to 5 sections) + simple enquiry bot, one consistent brand style | Payments, CRM, CMS, custom AI, domain/hosting fees |
 
-Prices are introductory and must be confirmed against the actual brief, content readiness, and delivery capacity before accepting an order. Public Uzbekistan listings and provider price pages show a wide range: simple landing offers around 500,000 UZS, while other providers list landing pages from 1,500,000 UZS and business packages around 1,000,000 UZS. The BEKIUZ offer is intentionally limited in scope, not a claim that every website or bot costs this amount.
+The 600,000 UZS poster price means only the tightly limited mini bundle; the 900,000 UZS package is the standard starter bundle. Prices are introductory and must be confirmed against the actual brief, content readiness, and delivery capacity before accepting an order. Public Uzbekistan listings and provider price pages show a wide range: simple landing offers around 500,000 UZS, while other providers list landing pages from 1,500,000 UZS and business packages around 1,000,000 UZS. The BEKIUZ offer is intentionally limited in scope, not a claim that every website or bot costs this amount.
 
 ## Net-profit calculation
 
