@@ -180,6 +180,42 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 @media(max-width:430px){.hero-actions .button{width:100%}.services-grid{grid-template-columns:1fr 1fr}.service-card{min-height:275px}.project-art{height:190px;padding:17px}.project-big{left:18px;bottom:19px;font-size:30px}.project-info{padding:15px;flex-direction:column;gap:10px}.field-row{grid-template-columns:1fr}.contact-copy h2{font-size:43px}.footer-nav{gap:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
+<style id="company-ux-polish">
+/* 2026-12-21 responsive and interaction polish */
+:root{scrollbar-gutter:stable}
+::selection{background:#d9ceff;color:#17151c}
+.button,.nav-cta,.contact-submit,.filter,.menu-toggle{touch-action:manipulation}
+.button:focus-visible,.nav-cta:focus-visible,.contact-submit:focus-visible,.filter:focus-visible,.menu-toggle:focus-visible{outline-offset:4px}
+.project-card,.service-card,.process-step,.about-panel,.contact-panel{min-width:0}
+.project-info p,.service-card p,.process-step p,.about-copy p{overflow-wrap:anywhere}
+.contact-form input,.contact-form textarea,.contact-form select{width:100%;min-width:0}
+.form-feedback{min-height:1.5em}
+@media(max-width:900px){
+.container{width:min(var(--max),calc(100% - 40px))}
+.hero{padding-top:65px}.hero-grid{gap:28px}.hero-visual{min-height:410px}
+.services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dark-grid{gap:38px}
+.process-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:30px}
+}
+@media(max-width:640px){
+.container{width:calc(100% - 36px)}.header{height:70px}.hero{padding:52px 0 42px}
+.hero-grid,.dark-grid,.about-panel{grid-template-columns:1fr}
+.hero h1{font-size:clamp(43px,12vw,64px)}.hero-copy{font-size:14px}
+.hero-visual{min-height:350px;margin-top:4px}.visual-core{width:230px;height:270px}
+.visual-orbit{width:310px}.float-label{padding:9px 11px;font-size:9px}
+.float-label.one{left:0;top:45px}.float-label.two{right:0;top:130px}.float-label.three{left:0;bottom:35px}
+.section{padding:76px 0}.section-head{display:block;margin-bottom:28px}
+.section-description{margin-top:16px}
+.services-grid,.projects,.process-grid{grid-template-columns:1fr}
+.service-card{min-height:235px}.project-art{height:225px}
+.dark-grid{gap:32px}.about-section{padding-top:0}.about-panel{gap:25px}.about-mark{min-height:180px}
+.contact-panel{grid-template-columns:1fr;gap:30px}.field-row{grid-template-columns:1fr}
+.footer-top{display:grid;gap:22px}.footer-nav{flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+</style>
 </head>
 <body>
 <div class="top-line"></div>
@@ -189,7 +225,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
       <span class="brand-mark">B.</span>
       <span class="brand-text"><strong>BEKIUZ</strong><small>COMPANY / STUDIO</small></span>
     </a>
-    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menyuni ochish" aria-expanded="false">☰</button>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menyuni ochish" aria-controls="mainNav" aria-expanded="false">☰</button>
     <nav class="nav" id="mainNav" aria-label="Asosiy navigatsiya">
       <a href="#services">Xizmatlar</a>
       <a href="#work">Konseptlar</a>
@@ -300,7 +336,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
     <div class="contact-panel reveal">
       <div class="contact-copy"><div class="section-kicker">06 / Aloqa</div><h2>Keyingi g‘oya<br>sizniki.</h2><p>Loyihangiz haqida qisqacha yozing. Biz vazifani ko‘rib chiqib, keyingi qadamni muhokama qilamiz.</p><div class="contact-links"><a class="contact-link" href="https://github.com/bekiuz" target="_blank" rel="noreferrer">GITHUB ↗</a><a class="contact-link" id="channelLink" href="#contact" hidden>TELEGRAM CHANNEL ↗</a><a class="contact-link" id="telegramLink" href="#contact" hidden>TELEGRAM ↗</a><a class="contact-link" id="emailLink" href="#contact" hidden>EMAIL ↗</a></div></div>
       <form class="contact-form" id="contactForm">
-        <div class="field-row"><div class="field"><label for="name">ISMINGIZ</label><input id="name" name="name" required maxlength="80" placeholder="Ismingiz"></div><div class="field"><label for="method">ALOQA</label><input id="method" name="method" required maxlength="120" placeholder="@username yoki email"></div></div>
+        <div class="field-row"><div class="field"><label for="name">ISMINGIZ</label><input id="name" name="name" type="text" autocomplete="name" required maxlength="80" placeholder="Ismingiz"></div><div class="field"><label for="method">ALOQA</label><input id="method" name="method" type="text" inputmode="email" autocomplete="email" required maxlength="120" placeholder="@username yoki email"></div></div>
         <div class="field"><label for="service">QAYSI XIZMAT?</label><select id="service" name="service"><option>Web-sayt</option><option>Telegram bot</option><option>AI yechim</option><option>Grafik dizayn</option><option>Brending</option><option>UI/UX dizayn</option><option>Boshqa loyiha</option></select></div>
         <div class="field"><label for="details">LOYIHA HAQIDA</label><textarea id="details" name="details" required maxlength="1500" placeholder="G‘oyangiz yoki hal qilmoqchi bo‘lgan vazifangiz..."></textarea></div>
         <button class="contact-submit" type="submit">SO‘ROVNI YUBORISH ↗</button>
@@ -379,8 +415,17 @@ document.getElementById("contactForm").addEventListener("submit",async function(
     return;
   }
   if(telegram){
-    window.open("https://t.me/"+encodeURIComponent(telegram)+"?text="+encodeURIComponent(message),"_blank","noopener,noreferrer");
-    feedback.textContent="Telegram ochildi. Xabarni tekshirib, o‘zingiz yuboring.";
+    var telegramUrl="https://t.me/"+encodeURIComponent(telegram)+"?text="+encodeURIComponent(message);
+    var popup=window.open(telegramUrl,"_blank");
+    if(popup){
+      try{popup.opener=null;}catch(error){}
+      feedback.textContent="Telegram oynasi ochildi. Xabarni tekshirib, o‘zingiz yuboring.";
+      return;
+    }
+    var copiedAfterBlock=await copyMessage(message);
+    feedback.textContent=copiedAfterBlock
+      ?"Brauzer Telegram oynasini blokladi. Tayyor xabar nusxalandi — Telegram'ga kirib yuboring."
+      :"Brauzer Telegram oynasini blokladi va xabarni nusxalab bo‘lmadi. Telegram manzilidan foydalaning: https://t.me/"+telegram;
     return;
   }
   var copied=await copyMessage(message);
