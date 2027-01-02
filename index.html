@@ -97,6 +97,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 .filters{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:23px}
 .filter{border:1px solid #d6d1df;background:transparent;color:#736e7b;border-radius:999px;padding:9px 14px;font-size:10px;font-weight:800;cursor:pointer;transition:all .2s}
 .filter.active,.filter:hover{background:var(--dark);border-color:var(--dark);color:white}
+.filter-status{margin:0 0 14px;color:#77727d;font:10px "DM Mono",monospace;letter-spacing:.03em}
 .projects{display:grid;grid-template-columns:1fr 1fr;gap:17px}
 .project-card{border:1px solid #d8d3de;border-radius:19px;overflow:hidden;background:#f8f7fa}
 .project-art{height:270px;position:relative;overflow:hidden;padding:22px;background:#17141f;color:white}
@@ -179,6 +180,10 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 @media(max-width:720px){.container{width:calc(100% - 34px)}.header{height:70px}.menu-toggle{display:grid;place-items:center}.nav{display:none;position:fixed;top:70px;left:0;right:0;bottom:0;background:var(--paper);padding:25px 25px 40px;align-items:stretch;flex-direction:column;gap:0}.nav.open{display:flex}.nav a{padding:17px 4px;border-bottom:1px solid var(--line);font-size:16px}.nav .nav-cta{margin-top:20px;justify-content:center;border:0;padding:16px}.hero{padding:61px 0 25px}.hero-grid{grid-template-columns:1fr;gap:18px}.hero h1{font-size:clamp(47px,11vw,68px);margin-top:20px}.hero-copy{font-size:14px}.hero-visual{min-height:365px;margin:0 -5px}.visual-orbit{width:330px}.visual-core{width:218px;height:255px}.visual-core:before{width:220px;height:220px}.visual-core:after{width:150px;height:150px;top:67px;left:34px}.core-symbol{width:93px;height:93px;border-radius:29px;font-size:65px}.core-caption{font-size:8px;margin-top:23px}.float-label{padding:9px 11px;font-size:8px}.float-label b{width:23px;height:23px}.float-label.one{top:43px;left:2px}.float-label.two{right:0;top:125px}.float-label.three{left:1px;bottom:29px}.hero-index{bottom:0}.ticker-track{justify-content:flex-start;overflow:hidden;min-height:57px;font-size:9px}.ticker-track span{flex-shrink:0}.section{padding:78px 0}.section-head{display:block;margin-bottom:28px}.section-title{font-size:clamp(36px,9vw,49px)}.section-description{margin-top:16px}.services-grid{gap:9px}.service-card{min-height:260px;padding:17px 15px}.service-card h3{font-size:16px;margin-top:25px}.service-card p{font-size:11px}.work-section{padding-block:78px}.project-art{height:220px}.project-shape{width:100px;height:100px;right:25px;top:65px}.project-big{font-size:35px}.dark-grid{grid-template-columns:1fr;gap:35px}.dark-section:before{width:340px;height:340px}.dark-lead{font-size:12px}.process-grid{grid-template-columns:1fr 1fr;gap:26px 16px}.process-step h3{margin-top:15px}.about-section{padding-top:0}.about-panel{grid-template-columns:1fr;gap:25px;padding:22px}.about-mark{min-height:180px;font-size:130px}.contact-section{padding:70px 0}.contact-panel{grid-template-columns:1fr;gap:29px}.contact-copy h2{font-size:48px}.footer-top{align-items:flex-start;flex-direction:column}.footer-bottom{flex-direction:column;gap:8px}}
 @media(max-width:430px){.hero-actions .button{width:100%}.services-grid{grid-template-columns:1fr 1fr}.service-card{min-height:275px}.project-art{height:190px;padding:17px}.project-big{left:18px;bottom:19px;font-size:30px}.project-info{padding:15px;flex-direction:column;gap:10px}.field-row{grid-template-columns:1fr}.contact-copy h2{font-size:43px}.footer-nav{gap:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+.live-projects{background:#f0edf5}.live-project-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}.live-project-card{min-height:230px;padding:22px;border:1px solid #dcd6e7;border-radius:17px;background:#fff;display:flex;flex-direction:column;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}.live-project-card:hover{transform:translateY(-4px);border-color:#a995f5;box-shadow:0 16px 34px rgba(42,31,70,.08)}.live-project-top{display:flex;justify-content:space-between;gap:10px;color:#7b68bd;font:9px "DM Mono",monospace;letter-spacing:.12em}.live-project-top span:last-child{color:#aaa3b4}.live-project-card h3{margin:28px 0 8px;font-size:19px;letter-spacing:-.045em}.live-project-card p{margin:0;color:#77727d;font-size:12px;line-height:1.75}.live-project-card a{margin-top:auto;padding-top:20px;color:var(--violet);font:10px "DM Mono",monospace;letter-spacing:.04em}.live-project-card a:hover{text-decoration:underline;text-underline-offset:4px}.live-project-card .project-private{margin-top:auto;padding-top:20px;color:#77727d;font:10px "DM Mono",monospace;letter-spacing:.02em}
+@media(max-width:980px){.live-project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:430px){.live-project-grid{grid-template-columns:1fr}.live-project-card{min-height:190px}}
 </style>
 </head>
 <body>
@@ -193,6 +198,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
     <nav class="nav" id="mainNav" aria-label="Asosiy navigatsiya">
       <a href="#services">Xizmatlar</a>
       <a href="#work">Konseptlar</a>
+      <a href="#products">Loyihalar</a>
       <a href="#approach">Yondashuv</a>
       <a href="#about">Kompaniya</a>
       <a class="nav-cta" href="#contact">Loyiha boshlash <span>↗</span></a>
@@ -251,24 +257,43 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
       <p class="section-description">Quyidagi kartalar xizmat yo‘nalishlarini ifodalovchi konseptual namunalar. Ular mijozlar uchun bajarilgan ishlar sifatida ko‘rsatilmaydi.</p>
     </div>
     <div class="filters" role="group" aria-label="Konseptlarni filtrlash">
-      <button class="filter active" type="button" data-filter="all" aria-pressed="true">Barchasi</button>
-      <button class="filter" type="button" data-filter="web" aria-pressed="false">Web</button>
-      <button class="filter" type="button" data-filter="ai" aria-pressed="false">AI</button>
-      <button class="filter" type="button" data-filter="bot" aria-pressed="false">Avtomatlashtirish</button>
-      <button class="filter" type="button" data-filter="design" aria-pressed="false">Dizayn</button>
+      <button class="filter active" type="button" data-filter="all" aria-pressed="true" aria-controls="projectGrid">Barchasi</button>
+      <button class="filter" type="button" data-filter="web" aria-pressed="false" aria-controls="projectGrid">Web</button>
+      <button class="filter" type="button" data-filter="ai" aria-pressed="false" aria-controls="projectGrid">AI</button>
+      <button class="filter" type="button" data-filter="bot" aria-pressed="false" aria-controls="projectGrid">Avtomatlashtirish</button>
+      <button class="filter" type="button" data-filter="design" aria-pressed="false" aria-controls="projectGrid">Dizayn</button>
     </div>
-    <div class="projects">
+    <p class="filter-status" id="filterStatus" role="status" aria-live="polite">4 ta konsept ko‘rsatilmoqda</p>
+    <div class="projects" id="projectGrid">
       <article class="project-card reveal" data-category="web"><div class="project-art web"><div class="project-topline"><span>BEKIUZ / DIGITAL</span><span>WEB CONCEPT</span></div><div class="project-shape"></div><div class="project-big">Your brand.<br><em>One clear space.</em></div></div><div class="project-info"><div><h3>Raqamli vitrina</h3><p>Brend va xizmatlar uchun zamonaviy web tajriba konsepti.</p></div><span class="project-tag">WEB</span></div></article>
       <article class="project-card reveal" data-category="ai"><div class="project-art ai"><div class="project-topline"><span>BEKIUZ / INTELLIGENCE</span><span>AI CONCEPT</span></div><div class="project-shape"></div><div class="project-big">Work smart.<br><em>Think further.</em></div></div><div class="project-info"><div><h3>AI yordamchi</h3><p>Foydalanuvchi vazifalarini yengillashtirishga qaratilgan konsept.</p></div><span class="project-tag">AI</span></div></article>
       <article class="project-card reveal" data-category="bot"><div class="project-art flow"><div class="project-topline"><span>BEKIUZ / AUTOMATION</span><span>BOT CONCEPT</span></div><div class="project-shape"></div><div class="project-big">Less routine.<br><em>More focus.</em></div></div><div class="project-info"><div><h3>Telegram jarayonlari</h3><p>Buyurtma va murojaatlarni boshqarish uchun bot konsepti.</p></div><span class="project-tag">BOT</span></div></article>
       <article class="project-card reveal" data-category="design"><div class="project-art brand"><div class="project-topline"><span>BEKIUZ / VISUAL</span><span>BRAND CONCEPT</span></div><div class="project-shape"></div><div class="project-big">Make it<br><em>recognizable.</em></div></div><div class="project-info"><div><h3>Vizual identifikatsiya</h3><p>Brend xarakterini ifodalovchi rang, tipografika va dizayn tizimi.</p></div><span class="project-tag">DESIGN</span></div></article>
     </div>
-    <p class="project-disclaimer">Portfolio haqiqiy loyihalar bilan yangilanganda, faqat tasdiqlangan ishlar va ruxsat etilgan materiallar joylanadi.</p>
+    <p class="project-disclaimer">Bu bo‘limdagi vizual namunalar konsept sifatida berilgan. Amaldagi BEKIUZ mahsulotlari va ularning repository havolalari keyingi bo‘limda alohida ko‘rsatilgan.</p>
+  </div>
+</section>
+<section class="section live-projects" id="products">
+  <div class="container">
+    <div class="section-head reveal">
+      <div><div class="section-kicker">03 / BEKIUZ ekotizimi</div><h2 class="section-title">Amaliy<br><span class="soft">loyihalarimiz.</span></h2></div>
+      <p class="section-description">Quyidagi havolalar BEKIUZ GitHub akkauntidagi real repositorylarga olib boradi. Repository mavjudligi mahsulotning ommaviy ishga tushirilganini anglatmaydi.</p>
+    </div>
+    <div class="live-project-grid">
+      <article class="live-project-card"><div class="live-project-top"><span>AI / EDUCATION</span><span>01</span></div><h3>Aqlli Ustoz</h3><p>O‘zbek tilidagi AI ta’lim yordamchisi va IELTS yo‘nalishi.</p><a href="https://github.com/bekiuz/aqlli-ustoz" target="_blank" rel="noopener noreferrer" aria-label="Aqlli Ustoz GitHub repositoryini yangi oynada ochish">Repositoryni ko‘rish ↗</a></article>
+      <article class="live-project-card"><div class="live-project-top"><span>AI PLATFORM</span><span>02</span></div><h3>Nari AI</h3><p>Sun’iy intellekt asosidagi yordamchi platforma loyihasi.</p><a href="https://github.com/bekiuz/nari_ai" target="_blank" rel="noopener noreferrer" aria-label="Nari AI GitHub repositoryini yangi oynada ochish">Repositoryni ko‘rish ↗</a></article>
+      <article class="live-project-card"><div class="live-project-top"><span>GAME / JAVA</span><span>03</span></div><h3>BEKIUZ Uzbekistan</h3><p>O‘zbekiston hududlari asosidagi Minecraft Java xarita prototipi.</p><a href="https://github.com/bekiuz/BEKIUZ-UZBEKISTAN" target="_blank" rel="noopener noreferrer" aria-label="BEKIUZ Uzbekistan GitHub repositoryini yangi oynada ochish">Repositoryni ko‘rish ↗</a></article>
+      <article class="live-project-card"><div class="live-project-top"><span>3D GAME</span><span>04</span></div><h3>JJK Cursed Game</h3><p>Anime ruhidagi 3D jangovar o‘yin prototipi.</p><span class="project-private" aria-label="Ichki repository, ommaviy havola mavjud emas">Ichki prototip · ommaviy havola yo‘q</span></article>
+      <article class="live-project-card"><div class="live-project-top"><span>AUDIO / CREATOR</span><span>05</span></div><h3>BEKIUZ DubLab</h3><p>Ovoz, dublyaj va audio tahlil vositalari loyihasi.</p><a href="https://github.com/bekiuz/bekiuz-dublab" target="_blank" rel="noopener noreferrer" aria-label="BEKIUZ DubLab GitHub repositoryini yangi oynada ochish">Repositoryni ko‘rish ↗</a></article>
+      <article class="live-project-card"><div class="live-project-top"><span>ANDROID</span><span>06</span></div><h3>Zuxrash Assistant</h3><p>Android uchun ovozli shaxsiy yordamchi ilovasi.</p><a href="https://github.com/bekiuz/zuxrash-android-assistant" target="_blank" rel="noopener noreferrer" aria-label="Zuxrash Assistant GitHub repositoryini yangi oynada ochish">Repositoryni ko‘rish ↗</a></article>
+      <article class="live-project-card"><div class="live-project-top"><span>LOCAL SERVICES</span><span>07</span></div><h3>BEKIUZ Usta</h3><p>Usta va mijozlarni bog‘lashga mo‘ljallangan xizmat platformasi.</p><a href="https://github.com/bekiuz/BEKIUZ-Usta" target="_blank" rel="noopener noreferrer" aria-label="BEKIUZ Usta GitHub repositoryini yangi oynada ochish">Repositoryni ko‘rish ↗</a></article>
+      <article class="live-project-card"><div class="live-project-top"><span>MARKETPLACE</span><span>08</span></div><h3>BEKIUZ Market AI</h3><p>AI imkoniyatlari bilan marketplace yo‘nalishidagi loyiha.</p><a href="https://github.com/bekiuz/BEKIUZ-Market-AI" target="_blank" rel="noopener noreferrer" aria-label="BEKIUZ Market AI GitHub repositoryini yangi oynada ochish">Repositoryni ko‘rish ↗</a></article>
+    </div>
   </div>
 </section>
 <section class="section dark-section" id="approach">
   <div class="container dark-grid">
-    <div class="reveal"><div class="section-kicker">03 / Yondashuv</div><h2 class="section-title">Chiroyli ko‘rinish<br><span class="soft">yetarli emas.</span></h2><p class="dark-lead">Yechim nafaqat yaxshi ko‘rinishi, balki o‘z vazifasini bajarishi ham kerak. Shu sabab har bir ishda maqsad, qulaylik va texnik asosni birga ko‘ramiz.</p></div>
+    <div class="reveal"><div class="section-kicker">04 / Yondashuv</div><h2 class="section-title">Chiroyli ko‘rinish<br><span class="soft">yetarli emas.</span></h2><p class="dark-lead">Yechim nafaqat yaxshi ko‘rinishi, balki o‘z vazifasini bajarishi ham kerak. Shu sabab har bir ishda maqsad, qulaylik va texnik asosni birga ko‘ramiz.</p></div>
     <div class="principles reveal">
       <div class="principle"><span class="principle-number">01</span><div><h3>Avval vazifani tushunamiz</h3><p>Loyiha kim uchun va qaysi muammoni hal qilishi kerakligini aniqlaymiz.</p></div></div>
       <div class="principle"><span class="principle-number">02</span><div><h3>Oddiy va qulay qilamiz</h3><p>Ortiqcha murakkabliksiz, foydalanuvchi tushunadigan tajriba yaratamiz.</p></div></div>
@@ -315,7 +340,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
     <div class="footer-top">
       <a class="brand" href="#top"><span class="brand-mark">B.</span><span class="brand-text"><strong>BEKIUZ</strong><small>COMPANY / STUDIO</small></span></a>
       <p class="footer-note">Build. Innovate. Scale.<br>G‘oyalarni foydali yechimlarga aylantiramiz.</p>
-      <nav class="footer-nav" aria-label="Pastki navigatsiya"><a href="#services">Xizmatlar</a><a href="#work">Konseptlar</a><a href="#about">Kompaniya</a><a href="#contact">Aloqa</a></nav>
+      <nav class="footer-nav" aria-label="Pastki navigatsiya"><a href="#services">Xizmatlar</a><a href="#work">Konseptlar</a><a href="#products">Loyihalar</a><a href="#about">Kompaniya</a><a href="#contact">Aloqa</a></nav>
     </div>
     <div class="footer-bottom"><span>© <span id="year"></span> BEKIUZ COMPANY</span><span>INDEPENDENT TECHNOLOGY STUDIO</span></div>
   </div>
@@ -345,9 +370,14 @@ document.querySelectorAll("[data-filter]").forEach(function(button){
       other.classList.toggle("active",active);
       other.setAttribute("aria-pressed",String(active));
     });
-    document.querySelectorAll(".project-card[data-category]").forEach(function(card){
-      card.hidden=filter!=="all"&&card.getAttribute("data-category")!==filter;
+    var visibleCount=0;
+    document.querySelectorAll("#projectGrid .project-card[data-category]").forEach(function(card){
+      var visible=filter==="all"||card.getAttribute("data-category")===filter;
+      card.hidden=!visible;
+      if(visible)visibleCount++;
     });
+    var status=document.getElementById("filterStatus");
+    if(status)status.textContent=visibleCount+" ta konsept ko‘rsatilmoqda";
   });
 });
 var telegram=String(CONFIG.telegramUsername||"").trim().replace(/^@/,"");
